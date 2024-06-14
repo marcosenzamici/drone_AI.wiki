@@ -1,6 +1,7 @@
 **Indice Wiki**
 
 1. Introduzione
+2. Specifiche drone
 2. Toolbox e librerie 
 3. Comunicazione WiFi tra il Drone e il PC
 4. Elaborazione dati
