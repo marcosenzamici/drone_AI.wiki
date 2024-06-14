@@ -1,2 +1,0 @@
-**Spiegazione del codice**
-
