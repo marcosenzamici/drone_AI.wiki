@@ -13,4 +13,4 @@ Libreria Python usata per webcam :
 
 Libreria Python per drone : 
 * pyparrot
-( Non presente negli script messi in questo Github , ma se ne fa cenno per future implementazioni ) 
+( Non utilizzata negli script disponibili su questo Github , ma se ne fa cenno per future implementazioni ) 
