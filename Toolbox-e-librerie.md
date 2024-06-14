@@ -10,3 +10,7 @@ Toolbox di MATLAB usati per webcam e telecamera drone :
 
 Libreria Python usata per webcam : 
 * opencv-python
+
+Libreria Python per drone : 
+* pyparrot
+ 
