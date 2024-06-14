@@ -1,4 +1,4 @@
-**Specifiche hardware drone**
+**Specifiche hardware drone Parrot Mambo Fly**
 
 * Design e costruzione: 
 
