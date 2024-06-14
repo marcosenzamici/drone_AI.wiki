@@ -1,6 +1,6 @@
 **Toolbox e librerie**
 
-Toolbox di MATLAB usati per webcam e telecamera drone sono : 
+Toolbox di MATLAB usati per webcam e telecamera drone : 
 * MATLAB Support Package for Parrot Drones
 * MATLAB Support Package for USB Webcams
 * Simulink Support Package for Parrot Minidrones
@@ -8,5 +8,5 @@ Toolbox di MATLAB usati per webcam e telecamera drone sono :
 * Computer Vision Toolbox
 * Deep Learning Toolbox
 
-Librerie Python usate per webcam sono : 
+Libreria Python usata per webcam : 
 * opencv-python
