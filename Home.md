@@ -1,4 +1,4 @@
-**Indice Wiki **
+**Indice Wiki**
 
 1. Introduzione
 2. Toolbox e librerie 
