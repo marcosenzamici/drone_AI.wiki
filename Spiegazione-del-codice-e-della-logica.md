@@ -1,5 +1,6 @@
 **Spiegazione del codice e della logica**
 
+
 % Definisce la larghezza e l'altezza dell'immagine desiderata
 w = 360;
 h = 240;
