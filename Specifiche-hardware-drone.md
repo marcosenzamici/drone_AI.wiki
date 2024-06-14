@@ -61,3 +61,7 @@ Compatibilità con controller dedicato
 Accessori: Compatibile con accessori aggiuntivi come cannone per palline, pinza per afferrare oggetti 
 
 Modalità di volo: Modalità di volo automatiche, come flips 
+
+Fonte specifiche hardware:  
+
+ldlc.com 
